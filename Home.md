@@ -25,5 +25,6 @@ Parameters focused on so far:
 
 
 [[Fixed fields]] (saved separately as they're binary) 
-* hera: /scratch2/NCEPDEV/climate/rgdev/mmablib/ice_scoring/fix
-* Mars: 
+* Hera: /scratch2/NCEPDEV/climate/rgdev/mmablib/ice_scoring/fix
+* Orion: 
+* Mars/Venus: 
