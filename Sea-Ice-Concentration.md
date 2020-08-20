@@ -1,0 +1,13 @@
+Total sea ice concentration is one of the fundamental state variables for sea ice. Satellite observations have traditionally been via passive microwave, e.g. nsidc.org.
+
+Good metrics for evaluating sea ice concentration are not necessarily trivial to find. One desirable feature for the metrics is that the value should not be affected by the inclusion or exclusion of areas where there is no uncertainty about the ice cover, for instance the tropics. Mean and rms error, for instance, do not pass this.
+
+Consider the global ocean of 350 million km^2 and a time when the ice pack is 24 million km^2. For simplicity, take ice concentration to be 1 everywhere there is ice. The mean error in saying that there is no ice anywhere is only 0.07 -- but this is a totally wrong field! This can be ameliorated somewhat by pre-selecting a subsection of the globe, for instance as in the [[fixed]] skip_hr. This limits to about 60 million km^2 that ever get cold enough for sea ice to be plausible [tn315](https://polar.ncep.noaa.gov/mmab/tn315/), so mean error would be 0.40. But that definition of 'plausible' is according to one person (RG) and ultimately somewhat arbitrary. A different definition of plausibility could give only 48 million km^2 of ocean in question, and mean error would rise to 0.50.
+
+Codes currently take advantage of approaches from precipitation verification -- contingency table with a critical value for ice concentration as opposed to rain totals.
+
+The 2x2 table is model predicts over x% cover, model doesn't; observations say over x% cover, observations say not. From here, one can easily find Probability of Detection, False Alarm Rate, what I call False Confidence Rate (model said there wasn't ice, but there was), and % correct. Some of these, % correct especially, still suffer from the matter of what domain the scoring is done in. For much the same reason, precipitation looks at Threat Score (also called critical success index) and Bias (a different thing than mean error), which are also computable from the contingency table.
+
+Threat score ignores the area where both observation and model/forecast said there would not be ice. Otherwise it is similar to %correct. But it gives no credit for predicting no ice in the tropics.
+
+Bias is the ratio between observed area that passes the cutoff and model/forecast area that does. This is a more integral constraint than the threat score, which also penalizes putting ice over the cutoff in the wrong areas. RG comment: some ice models are very inclined to make all ice concentrations very high, so bias near 1 (perfect) should not be assumed, particularly once the cutoff concentration passes 88% (approximate median ice concentration by area). 
