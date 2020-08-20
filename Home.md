@@ -6,7 +6,7 @@ Other fields as needed/desired/relevant
 
 Parameters focused on so far:
 * [[Sea Ice Concentration]]
-  * [[Contingency Table]], conditional on critical concentration -- Threat Score, Bias, %correct, ...
+  * Contingency Table, conditional on critical concentration -- Threat Score, Bias, %correct, ...
   * Plotted by contingency_plots.py (python3 w. matplotlib)
   * Persistence
 * [[Ice Edge]]
