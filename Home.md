@@ -1,10 +1,11 @@
 Welcome to the ice_scoring wiki!
 
-Generalized [[gross checks]] -- gross_checks/ -- little specialization to sea ice. See wiki page for more.
+[[CICE demonstration]]
 
-Other fields as needed/desired/relevant
+Generalized [[gross checks]] -- little specialization to sea ice. See wiki page for more, including ocean values.
 
-Parameters focused on so far:
+Parameters focused on so far, other fields or metrics as needed/desired/relevant:
+
 * [[Sea Ice Concentration]]
   * Contingency Table, conditional on critical concentration -- Threat Score, Bias, %correct, ...
   * Plotted by contingency_plots.py (python3 w. matplotlib)
@@ -20,11 +21,10 @@ Parameters focused on so far:
 * [[Sea Ice Thickness]]
   * v. Cryosat-2
 * [[Sea Ice Drift]] (Cumulative)
-  * IABP 'C' files as verification
+  * [IABP](https://iabp.apl.washington.edu/data.html) 'C' files as verification
   * IFREMER ice drift (legacy observations) as verification
-
 
 [[Fixed fields]] (saved separately as they're binary) 
 * Hera: /scratch2/NCEPDEV/climate/rgdev/mmablib/ice_scoring/fix
-* Orion: 
+* Orion: /home/rgrumbin/rgdev/verification_data
 * Mars/Venus: /u/Robert.Grumbine/para/mmablib/ice_scoring/fix
