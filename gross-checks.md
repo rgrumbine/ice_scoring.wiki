@@ -16,3 +16,15 @@ In addition to absolute limits, there are also checks for the low being sufficie
   * secondary is to add regionalized exceptions. e.g., the North Equatorial Currents can exceed 1.5 m/s, as may the major western boundary currents. But outside those modest areas, such speeds are rare or impossible. 
 
 
+
+***
+Detailed:
+in ice_scoring/gross_checks
+edit (copy and edit) hr3bcheck.sh for your system/configuration. That will include:
+* optionally: edit the batch submission controls
+* the python environment
+* set modelout to where the model output is
+* check that the file naming convention is unchanged, else update, e.g. ufs_ice/ufs_ice.scan.sh
+
+
+
