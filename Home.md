@@ -8,6 +8,7 @@ Parameters focused on so far, other fields or metrics as needed/desired/relevant
 
 * [[Sea Ice Concentration]]
   * Contingency Table, conditional on critical concentration -- Threat Score, Bias, %correct, ...
+  * Includes IIEE
   * Plotted by contingency_plots.py (python3 w. matplotlib)
   * Persistence
 * [[Ice Edge]]
@@ -19,12 +20,12 @@ Parameters focused on so far, other fields or metrics as needed/desired/relevant
   * v. OSI-SAF
   * v. NCEP
 * [[Sea Ice Thickness]]
-  * v. Cryosat-2
+  * v. Cryosat-2, VIIRS?, SMOS/SMAP
 * [[Sea Ice Drift]] (Cumulative)
   * [IABP](https://iabp.apl.washington.edu/data.html) 'C' files as verification
   * IFREMER ice drift (legacy observations) as verification
 
 [[Fixed fields]] (saved separately as they're binary) 
-* Hera: /scratch2/NCEPDEV/climate/rgdev/mmablib/ice_scoring/fix
-* Orion: /home/rgrumbin/rgdev/verification_data
-* Mars/Venus: /u/Robert.Grumbine/para/mmablib/ice_scoring/fix
+* Ursa: /scratch4/NCEPDEV/climate/rg/fix
+* WCOSS2: /u/rgrumbine/rg/fix
+* Gaea c6: /u/Robert.Grumbine/rg6/fix
